@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "ordercync",
+        "uuid": 3568728,
+        "checksum": "3k76qt"
+    },
+    "settings": {
+        "retries": 3,
+        "enabled": false,
+        "mode": "staging"
+    }
+}
